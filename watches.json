@@ -72,28 +72,6 @@
     },
     {
       "brand": "Rolex",
-      "price": "$40,750",
-      "model": "Yacht-Master II",
-      "boxPapers": "Full Set",
-      "status": "available",
-      "ref": "116688 / 18k Yellow Gold",
-      "images": [
-        "/uploads/dsc02959.jpg",
-        "/uploads/dsc02958.jpg",
-        "/uploads/dsc02960.jpg",
-        "/uploads/dsc02956.jpg",
-        "/uploads/dsc02955.jpg",
-        "/uploads/dsc02957.jpg",
-        "/uploads/dsc02968.jpg",
-        "/uploads/dsc02963.jpg",
-        "/uploads/img_5301.jpg"
-      ],
-      "condition": "Excellent",
-      "image": "/uploads/dsc02953.jpg",
-      "year": "2021"
-    },
-    {
-      "brand": "Rolex",
       "price": "$19,750",
       "model": "GMT-Master II \"Batgirl\"",
       "boxPapers": "Full Set",
@@ -424,6 +402,28 @@
       "boxPapers": "Full Set",
       "status": "sold",
       "image": "/uploads/dsc02104.jpg"
+    },
+    {
+      "brand": "Rolex",
+      "price": "",
+      "model": "Yacht-Master II",
+      "boxPapers": "Full Set",
+      "status": "sold",
+      "ref": "116688 / 18k Yellow Gold",
+      "images": [
+        "/uploads/dsc02959.jpg",
+        "/uploads/dsc02958.jpg",
+        "/uploads/dsc02960.jpg",
+        "/uploads/dsc02956.jpg",
+        "/uploads/dsc02955.jpg",
+        "/uploads/dsc02957.jpg",
+        "/uploads/dsc02968.jpg",
+        "/uploads/dsc02963.jpg",
+        "/uploads/img_5301.jpg"
+      ],
+      "condition": "Excellent",
+      "image": "/uploads/dsc02953.jpg",
+      "year": ""
     },
     {
       "brand": "Breitling",
