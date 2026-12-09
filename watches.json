@@ -72,6 +72,24 @@
     },
     {
       "brand": "Rolex",
+      "price": "$57,500",
+      "model": "Daytona",
+      "boxPapers": "Full Set",
+      "status": "available",
+      "ref": "126508 / 18K Yellow Gold",
+      "images": [
+        "/uploads/dsc03071.jpg",
+        "/uploads/dsc03074.jpg",
+        "/uploads/dsc03077.jpg",
+        "/uploads/dsc03081.jpg",
+        "/uploads/dsc03083.jpg"
+      ],
+      "condition": "Mint",
+      "image": "/uploads/dsc03079.jpg",
+      "year": "2025"
+    },
+    {
+      "brand": "Rolex",
       "price": "$19,750",
       "model": "GMT-Master II \"Batgirl\"",
       "boxPapers": "Full Set",
