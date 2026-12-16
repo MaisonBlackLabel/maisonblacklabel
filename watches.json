@@ -13,7 +13,7 @@
     },
     {
       "brand": "Audemars Piguet",
-      "price": "$45,500",
+      "price": "$44,500",
       "model": "Royal Oak Offshore Chronograph",
       "boxPapers": "Full Set",
       "status": "available",
@@ -51,24 +51,6 @@
       "condition": "Excellent",
       "image": "https://i.ebayimg.com/images/g/N1cAAeSwfBJqqZoM/s-l1600.jpg",
       "year": "2023"
-    },
-    {
-      "brand": "Blancpain",
-      "price": "$13,750",
-      "model": "Fifty Fathoms Bathyscaphe Quantième Complete",
-      "boxPapers": "Full Set",
-      "status": "available",
-      "ref": "5054-0153-B52A",
-      "images": [
-        "/uploads/dsc03013.jpg",
-        "/uploads/dsc03016.jpg",
-        "/uploads/dsc03019.jpg",
-        "/uploads/dsc03022.jpg",
-        "/uploads/img_5402.jpg"
-      ],
-      "condition": "Mint",
-      "image": "/uploads/dsc03012.jpg",
-      "year": "2025"
     },
     {
       "brand": "Rolex",
@@ -441,6 +423,24 @@
       ],
       "condition": "Excellent",
       "image": "/uploads/dsc02953.jpg",
+      "year": ""
+    },
+    {
+      "brand": "Blancpain",
+      "price": "",
+      "model": "Fifty Fathoms Bathyscaphe Quantième Complete",
+      "boxPapers": "Full Set",
+      "status": "sold",
+      "ref": "5054-0153-B52A",
+      "images": [
+        "/uploads/dsc03013.jpg",
+        "/uploads/dsc03016.jpg",
+        "/uploads/dsc03019.jpg",
+        "/uploads/dsc03022.jpg",
+        "/uploads/img_5402.jpg"
+      ],
+      "condition": "Mint",
+      "image": "/uploads/dsc03012.jpg",
       "year": ""
     },
     {
